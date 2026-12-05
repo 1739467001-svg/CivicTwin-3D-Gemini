@@ -1,0 +1,15 @@
+{
+  "name": "civictwin-3d-frontend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "数图 · CivicTwin 3D 路演级前端（离线单文件打包）",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "serve": "python3 -m http.server 8765 --directory frontend"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "three": "0.169.0"
+  }
+}

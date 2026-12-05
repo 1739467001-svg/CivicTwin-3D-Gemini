@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>数图 · CivicTwin 3D — 浙江省公共数据可信治理管道 × 3D 城市数据孪生选品台</title>
+  <link rel="stylesheet" href="./css/app.css?v=1796512847100" />
+</head>
+<body>
+<div id="app" class="app is-loading">
+
+  <!-- 3D 舞台 -->
+  <div id="stage" class="stage"></div>
+  <div class="vignette"></div>
+
+  <!-- 顶部栏 -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <polygon points="20,11 28,15.5 28,24.5 20,29 12,24.5 12,15.5" fill="currentColor" opacity=".9"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>数图 · CivicTwin 3D</h1>
+        <p>浙江省公共数据可信治理管道 × 3D 城市数据孪生选品台</p>
+      </div>
+    </div>
+
+    <div class="kpi-strip" id="kpiStrip">
+      <div class="kpi"><b class="kpi-val" data-kpi="tables">0</b><span>唯一数据表</span></div>
+      <div class="kpi"><b class="kpi-val" data-kpi="cols">0</b><span>已扫描字段</span></div>
+      <div class="kpi kpi-teal"><b class="kpi-val" data-kpi="openA">0</b><span>A 类无条件开放</span></div>
+      <div class="kpi kpi-red"><b class="kpi-val" data-kpi="guard">0</b><span>拦截 / 脱敏字段</span></div>
+      <div class="kpi kpi-amber"><b class="kpi-val" data-kpi="cover">0</b><span>字段级守卫覆盖</span></div>
+    </div>
+
+    <div class="top-actions">
+      <div class="seg" id="modeToggle" role="group" aria-label="沙盘治理态">
+        <button class="seg-btn" data-mode="raw">治理前</button>
+        <button class="seg-btn is-active" data-mode="clean">治理后</button>
+      </div>
+      <button class="btn btn-ghost" id="btnValue">主办方价值</button>
+      <button class="btn btn-ghost" id="btnLongtail">长尾复用</button>
+      <button class="btn btn-primary" id="btnTour">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
+        5 分钟路演导览
+      </button>
+    </div>
+  </header>
+
+  <!-- 左栏：真问题与选品 -->
+  <aside class="panel panel-left" id="leftPanel">
+    <div class="panel-head">
+      <span class="ph-idx">01</span>
+      <h2>真问题 → 可信数据选品</h2>
+    </div>
+
+    <div class="query-box">
+      <textarea id="questionInput" rows="2" placeholder="输入一个杭州/浙江的真问题，例如：杭州网约车出行与高速桥梁安全有哪些高可靠数据源？"></textarea>
+      <button id="matchBtn" class="btn btn-primary btn-block">智能撮合 + 合规体检</button>
+    </div>
+
+    <div class="block">
+      <div class="block-label">杭州标杆真问题 · 一键演示</div>
+      <div class="preset-list" id="presetList"></div>
+    </div>
+
+    <div class="block">
+      <div class="block-label">8 大城市治理领域图层</div>
+      <div class="domain-chips" id="domainChips"></div>
+    </div>
+
+    <div class="insight-card" id="insightCard" hidden>
+      <div class="ic-title">撮合洞察</div>
+      <p id="insightText"></p>
+      <div class="ic-terms" id="insightTerms"></div>
+      <div class="join-keys" id="joinKeys"></div>
+    </div>
+
+    <div class="results" id="matchResults">
+      <div class="empty">
+        点击上方任意<strong>标杆真问题</strong>，或自由输入问题，实时触发
+        <strong>3D 飞镜连线 · A 类选品 · B 类 PII 熔断审计</strong>。
+      </div>
+    </div>
+
+    <div class="panel-foot">
+      <button id="copyCardBtn" class="btn btn-outline btn-block" disabled>复制 Agent / MCP 接入卡片</button>
+    </div>
+  </aside>
+
+  <!-- 右栏：审计 / Diff / 复跑 -->
+  <aside class="panel panel-right" id="rightPanel">
+    <div class="panel-head">
+      <span class="ph-idx">02</span>
+      <h2>可信审计与确定性复跑</h2>
+    </div>
+
+    <div class="tabs" id="rightTabs">
+      <button class="tab is-active" data-tab="audit">字段级审计</button>
+      <button class="tab" data-tab="diff">真实样例行 Diff</button>
+      <button class="tab" data-tab="replay">一键复跑</button>
+    </div>
+
+    <div class="tab-body" id="tabAudit">
+      <div class="empty">
+        点击左侧任意数据表，查看 <strong>SQLite 真实字段级清洗结果、PII 熔断清单与协议依据</strong>。
+      </div>
+    </div>
+
+    <div class="tab-body" id="tabDiff" hidden>
+      <div class="empty">
+        标杆表已缓存<strong>官方预览接口的真实样例行</strong>，可逐格对照「原始行 vs 守卫后安全行」。
+      </div>
+    </div>
+
+    <div class="tab-body" id="tabReplay" hidden>
+      <div class="empty">先完成一次撮合，再来验证<strong>同输入严格同输出</strong>。</div>
+    </div>
+  </aside>
+
+  <!-- 底部坞：治理流水线 + 图例 + 相机 -->
+  <div class="dock" id="dock">
+    <div class="pipeline" id="pipeline"></div>
+    <div class="dock-row">
+      <div class="legend">
+        <span class="lg"><i class="sw sw-teal"></i>A 类无条件开放（11 地市 100%）</span>
+        <span class="lg"><i class="sw sw-red"></i>B 类受限 / 高危 PII（省级集中）</span>
+        <span class="lg"><i class="sw sw-gold"></i>真问题 3D 溯源飞线</span>
+        <span class="lg lg-tip">拖拽旋转 · 滚轮缩放 · 点击地市柱体钻取</span>
+      </div>
+      <div class="cam-btns">
+        <button class="chip-btn" id="camOverview">全省俯瞰</button>
+        <button class="chip-btn" id="camHangzhou">聚焦杭州</button>
+        <button class="chip-btn" id="camProvince">省级高敏区</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 悬停浮窗 -->
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <!-- 路演导览字幕 -->
+  <div class="tour" id="tour" hidden>
+    <div class="tour-progress" id="tourProgress"></div>
+    <div class="tour-body">
+      <div class="tour-step" id="tourStep">01 / 08</div>
+      <h3 id="tourTitle"></h3>
+      <p id="tourText"></p>
+      <div class="tour-metrics" id="tourMetrics"></div>
+    </div>
+    <div class="tour-controls">
+      <button class="btn btn-ghost" id="tourPrev">上一步</button>
+      <button class="btn btn-primary" id="tourNext">下一步</button>
+      <button class="btn btn-ghost" id="tourExit">退出导览</button>
+    </div>
+  </div>
+
+  <!-- 全屏视图：主办方价值 -->
+  <section class="view" id="viewValue" hidden></section>
+  <!-- 全屏视图：长尾复用 -->
+  <section class="view" id="viewLongtail" hidden></section>
+  <!-- 全屏视图：Agent / MCP 接入卡片 -->
+  <section class="view" id="viewCard" hidden></section>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <div class="loading" id="loading">
+    <div class="loading-inner">
+      <div class="loading-hex"></div>
+      <div class="loading-text">正在装载 23,476 张真实公共数据表…</div>
+    </div>
+  </div>
+</div>
+
+<!-- 数据与脚本：全部本地经典脚本，双击 file:// 亦可运行，断网可用 -->
+<script src="./data/geo.js?v=1796512847100"></script>
+<script src="./data/bundle.js?v=1796512847100"></script>
+<script src="./dist/app.js?v=1796512847100"></script>
+</body>
+</html>

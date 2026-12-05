@@ -1,0 +1,438 @@
+{
+  "global_stats": {
+    "total_tables": 23476,
+    "total_columns_scanned": 223670,
+    "risk_distribution": {
+      "MEDIUM": 3648,
+      "HIGH": 2272,
+      "LOW": 17556
+    },
+    "guard_action_distribution": {
+      "Require Citation": 57741,
+      "Block": 5738,
+      "Mask": 2540,
+      "Allow": 157651
+    },
+    "pii_category_distribution": {
+      "restricted_general": 55295,
+      "noise_filtered": 3321,
+      "corp_sensitive": 3761,
+      "personal_pii": 2490,
+      "security_cred": 1152,
+      "public_safe": 157651
+    }
+  },
+  "domains_3d": [
+    {
+      "domain_tag": "基层治理",
+      "total_tables": 8184,
+      "open_a_count": 6988,
+      "open_b_count": 1196,
+      "high_risk_count": 890,
+      "spatial_count": 1101,
+      "avg_hygiene": 98.0,
+      "total_rows": 19377648843
+    },
+    {
+      "domain_tag": "民生保障",
+      "total_tables": 3252,
+      "open_a_count": 2693,
+      "open_b_count": 559,
+      "high_risk_count": 393,
+      "spatial_count": 391,
+      "avg_hygiene": 95.1,
+      "total_rows": 10647640417
+    },
+    {
+      "domain_tag": "企服资质",
+      "total_tables": 2936,
+      "open_a_count": 2521,
+      "open_b_count": 415,
+      "high_risk_count": 269,
+      "spatial_count": 198,
+      "avg_hygiene": 93.9,
+      "total_rows": 3861301557
+    },
+    {
+      "domain_tag": "生态环保",
+      "total_tables": 2391,
+      "open_a_count": 2081,
+      "open_b_count": 310,
+      "high_risk_count": 159,
+      "spatial_count": 578,
+      "avg_hygiene": 95.8,
+      "total_rows": 5437147875
+    },
+    {
+      "domain_tag": "交通基建",
+      "total_tables": 1621,
+      "open_a_count": 1327,
+      "open_b_count": 294,
+      "high_risk_count": 132,
+      "spatial_count": 544,
+      "avg_hygiene": 95.1,
+      "total_rows": 133784910986
+    },
+    {
+      "domain_tag": "文体旅游",
+      "total_tables": 1606,
+      "open_a_count": 1519,
+      "open_b_count": 87,
+      "high_risk_count": 179,
+      "spatial_count": 381,
+      "avg_hygiene": 95.8,
+      "total_rows": 1038121844
+    },
+    {
+      "domain_tag": "商贸流通",
+      "total_tables": 1560,
+      "open_a_count": 1250,
+      "open_b_count": 310,
+      "high_risk_count": 81,
+      "spatial_count": 71,
+      "avg_hygiene": 94.9,
+      "total_rows": 144446140
+    },
+    {
+      "domain_tag": "医疗健康",
+      "total_tables": 997,
+      "open_a_count": 837,
+      "open_b_count": 160,
+      "high_risk_count": 164,
+      "spatial_count": 155,
+      "avg_hygiene": 95.1,
+      "total_rows": 1895400340
+    },
+    {
+      "domain_tag": "综合政务",
+      "total_tables": 929,
+      "open_a_count": 893,
+      "open_b_count": 36,
+      "high_risk_count": 5,
+      "spatial_count": 45,
+      "avg_hygiene": 80.9,
+      "total_rows": 329268495
+    }
+  ],
+  "demo_benchmarks": {
+    "a_class_spatial": [
+      {
+        "source_code": "S330601TAB0220220408000020",
+        "title": "绍兴市三区公交车辆定位与到站信息",
+        "provider": "绍兴市轨道交通集团",
+        "domain_tag": "交通基建",
+        "region_name": "绍兴市",
+        "data_count": 2141178000,
+        "hygiene_score": 100.0,
+        "col_count": 38
+      },
+      {
+        "source_code": "S331001TAB0220200605002453",
+        "title": "公交车辆位置信息",
+        "provider": "台州市交通运输局",
+        "domain_tag": "交通基建",
+        "region_name": "台州市",
+        "data_count": 2065337508,
+        "hygiene_score": 100.0,
+        "col_count": 11
+      },
+      {
+        "source_code": "330300_375",
+        "title": "公交gps信息",
+        "provider": "温州市数据局（市人工智能局）",
+        "domain_tag": "交通基建",
+        "region_name": "温州市",
+        "data_count": 1083363000,
+        "hygiene_score": 100.0,
+        "col_count": 11
+      },
+      {
+        "source_code": "330801_88242",
+        "title": "公交车GPS数据信息",
+        "provider": "衢通集团",
+        "domain_tag": "交通基建",
+        "region_name": "衢州市",
+        "data_count": 390019622,
+        "hygiene_score": 100.0,
+        "col_count": 9
+      },
+      {
+        "source_code": "jumMV/2023081410045641959",
+        "title": "杭州市富阳区网约车营运数据信息",
+        "provider": "富阳区数据资源管理局",
+        "domain_tag": "基层治理",
+        "region_name": "杭州市",
+        "data_count": 366044001,
+        "hygiene_score": 100.0,
+        "col_count": 26
+      },
+      {
+        "source_code": "9fagh/2024072416362171569",
+        "title": "市归集_杭州市淳安县数字乡村空气水质监测信息",
+        "provider": "淳安县数据资源中心",
+        "domain_tag": "生态环保",
+        "region_name": "杭州市",
+        "data_count": 164150831,
+        "hygiene_score": 100.0,
+        "col_count": 10
+      },
+      {
+        "source_code": "jumMV/2023112917051511497",
+        "title": "杭州市富阳区滴滴运行数据信息",
+        "provider": "富阳区数据资源管理局",
+        "domain_tag": "基层治理",
+        "region_name": "杭州市",
+        "data_count": 136569060,
+        "hygiene_score": 100.0,
+        "col_count": 17
+      },
+      {
+        "source_code": "S330603TAB0220200804000002",
+        "title": "柯桥区交警停车场动态停泊信息",
+        "provider": "柯桥区大数据中心",
+        "domain_tag": "交通基建",
+        "region_name": "绍兴市",
+        "data_count": 107988132,
+        "hygiene_score": 100.0,
+        "col_count": 6
+      },
+      {
+        "source_code": "jumMV/2023081020114447629",
+        "title": "杭州市富阳区网约车-订单信息",
+        "provider": "富阳区数据资源管理局",
+        "domain_tag": "交通基建",
+        "region_name": "杭州市",
+        "data_count": 81483856,
+        "hygiene_score": 100.0,
+        "col_count": 7
+      },
+      {
+        "source_code": "S330683TAB0220200528000002",
+        "title": "嵊州市停车场动态停泊信息",
+        "provider": "嵊州市城投集团",
+        "domain_tag": "交通基建",
+        "region_name": "绍兴市",
+        "data_count": 63006848,
+        "hygiene_score": 100.0,
+        "col_count": 6
+      },
+      {
+        "source_code": "M3eIZ/20211011154017969048",
+        "title": "桐庐县乡村空气质量空气监测站点信息",
+        "provider": "杭州市生态环境局桐庐分局",
+        "domain_tag": "生态环保",
+        "region_name": "杭州市",
+        "data_count": 49719084,
+        "hygiene_score": 100.0,
+        "col_count": 5
+      },
+      {
+        "source_code": "S330601TAB0220190712000007",
+        "title": "绍兴市三区公交线路站点关系信息",
+        "provider": "绍兴市轨道交通集团",
+        "domain_tag": "交通基建",
+        "region_name": "绍兴市",
+        "data_count": 43571919,
+        "hygiene_score": 100.0,
+        "col_count": 11
+      },
+      {
+        "source_code": "330300_19653",
+        "title": "公交车实时位置信息",
+        "provider": "温州市交通运输局",
+        "domain_tag": "交通基建",
+        "region_name": "温州市",
+        "data_count": 36099000,
+        "hygiene_score": 100.0,
+        "col_count": 8
+      },
+      {
+        "source_code": "TAB20260427019198",
+        "title": "安吉县城投集团智慧停车系统-停车场驶入驶出记录信息",
+        "provider": "安吉县城投集团",
+        "domain_tag": "交通基建",
+        "region_name": "湖州市",
+        "data_count": 35972850,
+        "hygiene_score": 100.0,
+        "col_count": 20
+      },
+      {
+        "source_code": "330801_59503",
+        "title": "龙游县公共自行车网点信息",
+        "provider": "龙游县政府办公室",
+        "domain_tag": "基层治理",
+        "region_name": "衢州市",
+        "data_count": 33686014,
+        "hygiene_score": 100.0,
+        "col_count": 14
+      }
+    ],
+    "b_class_compliance": [
+      {
+        "source_code": "S330000TAB0320250727000002",
+        "title": "浙里建-建筑市场监管-企业基本信息",
+        "provider": "省政府机构/省建设厅",
+        "domain_tag": "企服资质",
+        "data_count": 94380,
+        "hygiene_score": 94.2,
+        "noise_col_count": 6,
+        "pii_col_count": 21,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0320230117000001",
+        "title": "放射物品道路运输通行证",
+        "provider": "省政府机构/省公安厅",
+        "domain_tag": "交通基建",
+        "data_count": 840,
+        "hygiene_score": 92.8,
+        "noise_col_count": 6,
+        "pii_col_count": 16,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0320210619000008",
+        "title": "基金会档案信息",
+        "provider": "省政府机构/省民政厅",
+        "domain_tag": "基层治理",
+        "data_count": 1413,
+        "hygiene_score": 84.7,
+        "noise_col_count": 16,
+        "pii_col_count": 14,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0320210520000002",
+        "title": "建筑企业资质信息",
+        "provider": "省政府机构/省建设厅",
+        "domain_tag": "企服资质",
+        "data_count": 57549,
+        "hygiene_score": 80.0,
+        "noise_col_count": 8,
+        "pii_col_count": 14,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220240729000001",
+        "title": "浙农才数字化信息",
+        "provider": "省政府机构/省农业农村厅",
+        "domain_tag": "民生保障",
+        "data_count": 808260,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 14,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0320210703000012",
+        "title": "建筑市场监管信息施工许可信息",
+        "provider": "省政府机构/省建设厅",
+        "domain_tag": "企服资质",
+        "data_count": 203217,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 14,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220201012000028",
+        "title": "建筑工程施工许可证（正本）",
+        "provider": "省政府机构/省建设厅",
+        "domain_tag": "企服资质",
+        "data_count": 98095,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 14,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220190606000090",
+        "title": "医疗卫生其他传染病监督机构信息",
+        "provider": "省政府机构/省卫生健康委",
+        "domain_tag": "医疗健康",
+        "data_count": 57123,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 13,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220180412002624",
+        "title": "会计代理记账机构信息",
+        "provider": "省政府机构/省财政厅",
+        "domain_tag": "商贸流通",
+        "data_count": 7868,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 13,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220250928000027",
+        "title": "浙茶香龙井茶准用证申请详细信息",
+        "provider": "省政府机构/省农业农村厅",
+        "domain_tag": "民生保障",
+        "data_count": 716,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 12,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220221027000020",
+        "title": "孤儿、困境儿童信息",
+        "provider": "省政府机构/省民政厅",
+        "domain_tag": "基层治理",
+        "data_count": 48739,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 11,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0320221203000001",
+        "title": "行政许可错误数据",
+        "provider": "省政府机构/省发展改革委",
+        "domain_tag": "企服资质",
+        "data_count": 18291570,
+        "hygiene_score": 86.9,
+        "noise_col_count": 8,
+        "pii_col_count": 10,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220231113000003",
+        "title": "药品经营许可证（国标）",
+        "provider": "省政府机构/省药监局",
+        "domain_tag": "医疗健康",
+        "data_count": 42579,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 10,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220200713000024",
+        "title": "人防工程项目库信息",
+        "provider": "省委机构/省委军民融合办省国动办",
+        "domain_tag": "企服资质",
+        "data_count": 3905,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 10,
+        "risk_level": "HIGH"
+      },
+      {
+        "source_code": "S330000TAB0220260422000020",
+        "title": "浙农经管-合同签订人表信息",
+        "provider": "省政府机构/省农业农村厅",
+        "domain_tag": "民生保障",
+        "data_count": 3255,
+        "hygiene_score": 100.0,
+        "noise_col_count": 0,
+        "pii_col_count": 10,
+        "risk_level": "HIGH"
+      }
+    ]
+  }
+}

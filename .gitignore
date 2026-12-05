@@ -1,0 +1,16 @@
+# Dependencies & virtualenvs
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Large local SQLite database (regenerate in 35s via 02_全量拉取与体检_23897张表.command)
+data/civictwin.db
+data/civictwin.db-wal
+data/civictwin.db-shm
+data/*.log
+
+# Legacy backup & macOS metadata
+frontend_v1_legacy/
+.DS_Store
+*.swp

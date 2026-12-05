@@ -1,0 +1,32 @@
+{
+  "统一社会信用代码": {
+    "tables_with_key": 2089,
+    "a_class_tables": 1379,
+    "cross_domain_pairs_mined": 120,
+    "confidence": 0.96
+  },
+  "行政区划编码": {
+    "tables_with_key": 1463,
+    "a_class_tables": 869,
+    "cross_domain_pairs_mined": 120,
+    "confidence": 0.92
+  },
+  "经纬度空间坐标": {
+    "tables_with_key": 1488,
+    "a_class_tables": 1360,
+    "cross_domain_pairs_mined": 120,
+    "confidence": 0.94
+  },
+  "企业/机构主体名称": {
+    "tables_with_key": 3223,
+    "a_class_tables": 2495,
+    "cross_domain_pairs_mined": 120,
+    "confidence": 0.85
+  },
+  "时间区间/日期": {
+    "tables_with_key": 463,
+    "a_class_tables": 329,
+    "cross_domain_pairs_mined": 120,
+    "confidence": 0.78
+  }
+}

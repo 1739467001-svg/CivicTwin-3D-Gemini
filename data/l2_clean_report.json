@@ -1,0 +1,155 @@
+{
+  "total_tables": 23476,
+  "total_columns": 223670,
+  "total_noise_columns": 3321,
+  "avg_hygiene_score": 95.5,
+  "spatial_tables_count": 3464,
+  "domain_distribution": {
+    "基层治理": 8184,
+    "民生保障": 3252,
+    "企服资质": 2936,
+    "生态环保": 2391,
+    "交通基建": 1621,
+    "文体旅游": 1606,
+    "商贸流通": 1560,
+    "医疗健康": 997,
+    "综合政务": 929
+  },
+  "top_spatial_a_candidates": [
+    {
+      "source_code": "S330601TAB0220220408000020",
+      "title": "绍兴市三区公交车辆定位与到站信息",
+      "provider": "绍兴市轨道交通集团",
+      "region_name": "绍兴市",
+      "data_count": 2141178000,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "S331001TAB0220200605002453",
+      "title": "公交车辆位置信息",
+      "provider": "台州市交通运输局",
+      "region_name": "台州市",
+      "data_count": 2065337508,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "330300_375",
+      "title": "公交gps信息",
+      "provider": "温州市数据局（市人工智能局）",
+      "region_name": "温州市",
+      "data_count": 1083363000,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "330801_88242",
+      "title": "公交车GPS数据信息",
+      "provider": "衢通集团",
+      "region_name": "衢州市",
+      "data_count": 390019622,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "jumMV/2023081410045641959",
+      "title": "杭州市富阳区网约车营运数据信息",
+      "provider": "富阳区数据资源管理局",
+      "region_name": "杭州市",
+      "data_count": 366044001,
+      "hygiene_score": 100.0,
+      "domain_tag": "基层治理"
+    },
+    {
+      "source_code": "9fagh/2024072416362171569",
+      "title": "市归集_杭州市淳安县数字乡村空气水质监测信息",
+      "provider": "淳安县数据资源中心",
+      "region_name": "杭州市",
+      "data_count": 164150831,
+      "hygiene_score": 100.0,
+      "domain_tag": "生态环保"
+    },
+    {
+      "source_code": "jumMV/2023112917051511497",
+      "title": "杭州市富阳区滴滴运行数据信息",
+      "provider": "富阳区数据资源管理局",
+      "region_name": "杭州市",
+      "data_count": 136569060,
+      "hygiene_score": 100.0,
+      "domain_tag": "基层治理"
+    },
+    {
+      "source_code": "S330603TAB0220200804000002",
+      "title": "柯桥区交警停车场动态停泊信息",
+      "provider": "柯桥区大数据中心",
+      "region_name": "绍兴市",
+      "data_count": 107988132,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "jumMV/2023081020114447629",
+      "title": "杭州市富阳区网约车-订单信息",
+      "provider": "富阳区数据资源管理局",
+      "region_name": "杭州市",
+      "data_count": 81483856,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "S330683TAB0220200528000002",
+      "title": "嵊州市停车场动态停泊信息",
+      "provider": "嵊州市城投集团",
+      "region_name": "绍兴市",
+      "data_count": 63006848,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "M3eIZ/20211011154017969048",
+      "title": "桐庐县乡村空气质量空气监测站点信息",
+      "provider": "杭州市生态环境局桐庐分局",
+      "region_name": "杭州市",
+      "data_count": 49719084,
+      "hygiene_score": 100.0,
+      "domain_tag": "生态环保"
+    },
+    {
+      "source_code": "S330601TAB0220190712000007",
+      "title": "绍兴市三区公交线路站点关系信息",
+      "provider": "绍兴市轨道交通集团",
+      "region_name": "绍兴市",
+      "data_count": 43571919,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "330300_19653",
+      "title": "公交车实时位置信息",
+      "provider": "温州市交通运输局",
+      "region_name": "温州市",
+      "data_count": 36099000,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "TAB20260427019198",
+      "title": "安吉县城投集团智慧停车系统-停车场驶入驶出记录信息",
+      "provider": "安吉县城投集团",
+      "region_name": "湖州市",
+      "data_count": 35972850,
+      "hygiene_score": 100.0,
+      "domain_tag": "交通基建"
+    },
+    {
+      "source_code": "330801_59503",
+      "title": "龙游县公共自行车网点信息",
+      "provider": "龙游县政府办公室",
+      "region_name": "衢州市",
+      "data_count": 33686014,
+      "hygiene_score": 100.0,
+      "domain_tag": "基层治理"
+    }
+  ]
+}

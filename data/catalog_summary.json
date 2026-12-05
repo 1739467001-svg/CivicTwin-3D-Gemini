@@ -1,0 +1,158 @@
+{
+  "total_ingested": 23476,
+  "open_type_distribution": {
+    "A": 20109,
+    "B": 3367
+  },
+  "data_type_top15": {
+    "未知": 14593,
+    "数据库/其他": 5021,
+    "数据库/mysql": 2100,
+    "电子表格/xlsx": 745,
+    "数据库/oracle": 302,
+    "数据库/sqlServer": 205,
+    "电子表格/xls": 172,
+    "数据库/odps": 98,
+    "数据库/polardb": 56,
+    "数据库/postgresql": 30,
+    "自描述格式/其他": 22,
+    "电子表格/其他": 22,
+    "电子文件/其他": 21,
+    "数据库/mongodb": 17,
+    "电子文件/pdf": 16
+  },
+  "top_providers": [
+    {
+      "provider": "省政府机构/省农业农村厅",
+      "count": 384
+    },
+    {
+      "provider": "省政府机构/省交通运输厅",
+      "count": 298
+    },
+    {
+      "provider": "省政府机构/省建设厅",
+      "count": 280
+    },
+    {
+      "provider": "宁波市统计局",
+      "count": 269
+    },
+    {
+      "provider": "省政府机构/省发展改革委",
+      "count": 200
+    },
+    {
+      "provider": "丽水市统计局",
+      "count": 196
+    },
+    {
+      "provider": "省政府机构/省市场监管局",
+      "count": 181
+    },
+    {
+      "provider": "拱墅区数据资源管理局",
+      "count": 165
+    },
+    {
+      "provider": "省政府机构/省数据局（省政务服务办）",
+      "count": 162
+    },
+    {
+      "provider": "西湖区数据资源局",
+      "count": 160
+    },
+    {
+      "provider": "省政府机构/省司法厅（省综合执法办）",
+      "count": 159
+    },
+    {
+      "provider": "慈溪市",
+      "count": 156
+    },
+    {
+      "provider": "象山县",
+      "count": 155
+    },
+    {
+      "provider": "台州市统计局",
+      "count": 151
+    },
+    {
+      "provider": "镇海区",
+      "count": 140
+    },
+    {
+      "provider": "杭州市统计局、杭州市社会经济调查队",
+      "count": 135
+    },
+    {
+      "provider": "省政府机构/省商务厅",
+      "count": 135
+    },
+    {
+      "provider": "省政府机构/省生态环境厅",
+      "count": 134
+    },
+    {
+      "provider": "江北区",
+      "count": 130
+    },
+    {
+      "provider": "义乌市市府办",
+      "count": 128
+    }
+  ],
+  "top_regions": [
+    {
+      "region": "浙江省",
+      "count": 3985
+    },
+    {
+      "region": "杭州市",
+      "count": 3686
+    },
+    {
+      "region": "金华市",
+      "count": 2272
+    },
+    {
+      "region": "宁波市",
+      "count": 2066
+    },
+    {
+      "region": "温州市",
+      "count": 1985
+    },
+    {
+      "region": "绍兴市",
+      "count": 1822
+    },
+    {
+      "region": "台州市",
+      "count": 1709
+    },
+    {
+      "region": "衢州市",
+      "count": 1581
+    },
+    {
+      "region": "嘉兴市",
+      "count": 1503
+    },
+    {
+      "region": "湖州市",
+      "count": 1071
+    },
+    {
+      "region": "丽水市",
+      "count": 1039
+    },
+    {
+      "region": "舟山市",
+      "count": 757
+    }
+  ],
+  "empty_tables_count": 103,
+  "failed_crawl_count": 2
+}
