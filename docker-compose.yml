@@ -1,0 +1,7 @@
+services:
+  civictwin-3d:
+    build: .
+    container_name: civictwin-3d
+    restart: unless-stopped
+    ports:
+      - "8088:80"
